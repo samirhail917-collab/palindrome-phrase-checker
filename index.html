@@ -1,0 +1,5 @@
+<!doctype html>
+<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Palindrome Phrase Checker</title><style>body{font-family:system-ui,sans-serif;max-width:720px;margin:40px auto;padding:24px;line-height:1.5;color:#1f2328}input,button{font:inherit;padding:10px;margin:6px 6px 6px 0}button{cursor:pointer}#result{font-weight:700;margin-top:16px}</style></head>
+<body><h1>Palindrome Phrase Checker</h1><p>Enter a word or phrase to check whether it reads the same backwards, ignoring spaces and punctuation.</p>
+<label>Word or phrase <input id="text" value="Never odd or even"></label><button id="go">Check</button><p id="result" aria-live="polite"></p>
+<script>document.getElementById('go').onclick=()=>{const s=document.getElementById('text').value.toLowerCase().replace(/[^a-z0-9]/g,''),r=document.getElementById('result');if(!s){r.textContent='Please enter a word or phrase.';return}r.textContent=s===s.split('').reverse().join('')?'Yes, that is a palindrome.':'No, that is not a palindrome.';};</script></body></html>
